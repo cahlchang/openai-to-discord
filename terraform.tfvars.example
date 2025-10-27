@@ -1,0 +1,9 @@
+# AWS設定
+aws_region = "ap-northeast-1"
+
+# OpenAI設定
+openai_admin_key = "your-openai-admin-key"
+openai_org_id    = "your-openai-org-id"
+
+# Discord設定
+discord_webhook_url = "your-discord-webhook-url"

@@ -1,0 +1,6 @@
+# OpenAI API設定
+export OPENAI_ADMIN_KEY="your-openai-admin-key"  # 組織管理画面で発行したAdmin API Key
+export OPENAI_ORG_ID="org-..."
+
+# Discord Webhook設定
+export DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/..."
